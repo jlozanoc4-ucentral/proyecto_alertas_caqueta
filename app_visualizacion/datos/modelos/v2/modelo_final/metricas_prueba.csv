@@ -1,0 +1,2 @@
+nombre,modelo_final,conjunto,roc_auc,pr_auc,f1_score,precision,recall,especificidad,accuracy,tn,fp,fn,tp,umbral,n_sin_atd_reciente,prevalencia_sin_atd_reciente,roc_auc_sin_atd_reciente,recall_sin_atd_reciente,precision_sin_atd_reciente
+XGBoost,True,prueba,0.8811884899419729,0.7477712904953517,0.6803207251176573,0.6791763341067285,0.6814689791642417,0.8701826033891941,0.8159496889007828,37075,5531,5473,11709,0.4984155595302582,46607,0.15008475121762826,0.8388850260680857,0.4477483917083631,0.4791921664626683

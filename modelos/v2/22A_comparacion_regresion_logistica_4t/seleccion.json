@@ -1,0 +1,49 @@
+{
+  "generado": "2026-10-21T16:57:39",
+  "algoritmo": "Regresión logística",
+  "configuracion": "Original",
+  "parametros": {
+    "C": 1.0,
+    "max_iter": 1000,
+    "class_weight": "balanced"
+  },
+  "umbral_regla": 0.6603326151540386,
+  "precision_minima": 0.5875720370834377,
+  "metricas_validacion": {
+    "nombre": "Original",
+    "segundos_entrenamiento": 2.7942115000332706,
+    "conjunto": "validacion",
+    "roc_auc": 0.9063038042548732,
+    "pr_auc": 0.7686966447535628,
+    "f1_score": 0.6798549069658091,
+    "precision": 0.5875761973875181,
+    "recall": 0.8065184476850745,
+    "especificidad": 0.8496157835686615,
+    "accuracy": 0.840570014049642,
+    "tn": 40135,
+    "fp": 7104,
+    "fn": 2428,
+    "tp": 10121,
+    "umbral": 0.6603326151540386,
+    "n_sin_atd_reciente": 43824,
+    "prevalencia_sin_atd_reciente": 0.07231197517342096,
+    "roc_auc_sin_atd_reciente": 0.8181056344672182,
+    "recall_sin_atd_reciente": 0.41022404544020197,
+    "precision_sin_atd_reciente": 0.3114518447532343,
+    "regla_umbral": "precisión ≥ persistencia"
+  },
+  "particion": {
+    "entrenamiento": [
+      "2016_T2",
+      "2019_T2"
+    ],
+    "validacion": [
+      "2020_T2",
+      "2021_T1"
+    ],
+    "prueba": [
+      "2022_T1",
+      "2022_T4"
+    ]
+  }
+}

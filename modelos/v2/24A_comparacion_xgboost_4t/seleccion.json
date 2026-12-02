@@ -1,0 +1,54 @@
+{
+  "generado": "2026-10-21T17:20:41",
+  "algoritmo": "XGBoost",
+  "configuracion": "Conservador",
+  "parametros": {
+    "n_estimators": 800,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 10,
+    "reg_lambda": 1.0,
+    "gamma": 0.0
+  },
+  "umbral_regla": 0.4984155595302582,
+  "precision_minima": 0.5875720370834377,
+  "metricas_validacion": {
+    "nombre": "Conservador",
+    "segundos_entrenamiento": 17.32852290000301,
+    "conjunto": "validacion",
+    "roc_auc": 0.9155598215203012,
+    "pr_auc": 0.7878756197341631,
+    "f1_score": 0.685909558408812,
+    "precision": 0.5875966348340155,
+    "recall": 0.8237309745796478,
+    "especificidad": 0.8464192722115201,
+    "accuracy": 0.8416571887335251,
+    "tn": 39984,
+    "fp": 7255,
+    "fn": 2212,
+    "tp": 10337,
+    "umbral": 0.4984155595302582,
+    "n_sin_atd_reciente": 43824,
+    "prevalencia_sin_atd_reciente": 0.07231197517342096,
+    "roc_auc_sin_atd_reciente": 0.8400673858281278,
+    "recall_sin_atd_reciente": 0.4976333228147681,
+    "precision_sin_atd_reciente": 0.30444015444015443,
+    "regla_umbral": "precisión ≥ persistencia"
+  },
+  "particion": {
+    "entrenamiento": [
+      "2016_T2",
+      "2019_T2"
+    ],
+    "validacion": [
+      "2020_T2",
+      "2021_T1"
+    ],
+    "prueba": [
+      "2022_T1",
+      "2022_T4"
+    ]
+  }
+}

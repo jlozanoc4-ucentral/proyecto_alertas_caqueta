@@ -1,0 +1,6 @@
+nombre,modelo_final,conjunto,roc_auc,pr_auc,f1_score,precision,recall,especificidad,accuracy,tn,fp,fn,tp,umbral,n_sin_atd_reciente,prevalencia_sin_atd_reciente,roc_auc_sin_atd_reciente,recall_sin_atd_reciente,precision_sin_atd_reciente
+Regresión logística,False,prueba,0.9003,0.7722,0.7097,0.7161,0.7034,0.8876,0.8346,37816,4790,5097,12085,0.6603,46607,0.1501,0.864,0.3977,0.5325
+Red neuronal,False,prueba,0.8789,0.7501,0.7015,0.6749,0.7304,0.8581,0.8214,36560,6046,4632,12550,0.2115,46607,0.1501,0.8418,0.5487,0.4945
+XGBoost,True,prueba,0.8812,0.7478,0.6803,0.6792,0.6815,0.8702,0.8159,37075,5531,5473,11709,0.4984,46607,0.1501,0.8389,0.4477,0.4792
+Random Forest,False,prueba,0.8993,0.7643,0.7008,0.6908,0.7112,0.8716,0.8255,37136,5470,4962,12220,0.494,46607,0.1501,0.8675,0.4572,0.5035
+Persistencia (línea base),False,prueba,0.8862,0.7593,0.671,0.7729,0.5929,0.9297,0.8329,39612,2994,6995,10187,,46607,0.1501,0.811,0.0,0.0

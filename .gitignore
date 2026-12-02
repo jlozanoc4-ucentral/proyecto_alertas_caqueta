@@ -1,0 +1,35 @@
+# Archivos de más de 100 MB (GitHub los rechaza)
+DEM/DEMCOL.tif
+dataset_modelamiento/dataset_modelamiento_Caqueta_panel_consolidado.csv
+dataset_modelamiento/dataset_modelamiento_Caqueta_panel_consolidado.xlsx
+clima/ERA5Land_procesado/ERA5Land_temperatura_mensual_celdas_2015_2025.csv
+clima/CHIRPS_procesado/CHIRPS_precipitacion_mensual_celdas_2015_2025.csv
+clima/CHIRPS_procesado/CHIRPS_antecedentes_temporales_2016_2025.csv
+
+# Configuración local y de herramientas
+.claude/
+.vscode/
+app_visualizacion/.vscode/
+
+# Respaldos y paquetes duplicados
+app_visualizacion/.respaldo_antes_azure/
+app_visualizacion/app_visualizacion_azure.zip
+*.bak
+*.backup.ipynb
+*(1).xml
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Documento del trabajo de grado (quitar esta línea si se quiere publicar)
+Trabajo_de_ grado_*.docx
+
+# CSV intermedios (los regeneran los notebooks). Solo se publican los que lee la app.
+*.csv
+*.csv.gz
+!app_visualizacion/datos/**/*.csv
+!app_visualizacion/datos/**/*.csv.gz

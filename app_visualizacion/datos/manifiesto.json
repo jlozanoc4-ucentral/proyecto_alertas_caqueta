@@ -1,0 +1,115 @@
+{
+  "generado_utc": "2026-11-17T13:39:57.420621+00:00",
+  "descripcion": "Copias autocontenidas para visualizacion; los archivos de origen fuera de app_visualizacion no se modificaron. El sha256 de version.json identifica el panel original de entrenamiento, no el extracto comprimido.",
+  "archivos": [
+    {
+      "origen": "modelos/v2/modelo_final/version.json",
+      "destino": "datos/modelos/v2/modelo_final/version.json",
+      "bytes": 3325,
+      "sha256_origen": "fe57bf9b1af32dba7add51acd53162989cf57b03f8a042b8f6cdc0dc4de8aa8a",
+      "sha256_copia": "fe57bf9b1af32dba7add51acd53162989cf57b03f8a042b8f6cdc0dc4de8aa8a"
+    },
+    {
+      "origen": "modelos/v2/modelo_final/predicciones_prueba.csv",
+      "destino": "datos/modelos/v2/modelo_final/predicciones_prueba.csv",
+      "bytes": 1990276,
+      "sha256_origen": "98d670485b04df6340626214d0359532dd47ea6d556219bcbf71d6dd6c1f7107",
+      "sha256_copia": "98d670485b04df6340626214d0359532dd47ea6d556219bcbf71d6dd6c1f7107"
+    },
+    {
+      "origen": "modelos/v2/modelo_final/predicciones_operativas.csv",
+      "destino": "datos/modelos/v2/modelo_final/predicciones_operativas.csv",
+      "bytes": 736217,
+      "sha256_origen": "41a521834d5e9cd544cf7edef315c4705f0bb33b3ebec08e1385c096d326bfdb",
+      "sha256_copia": "41a521834d5e9cd544cf7edef315c4705f0bb33b3ebec08e1385c096d326bfdb"
+    },
+    {
+      "origen": "modelos/v2/modelo_final/metricas_validacion.csv",
+      "destino": "datos/modelos/v2/modelo_final/metricas_validacion.csv",
+      "bytes": 919,
+      "sha256_origen": "dc3169ccc93ce4bcc6cfe52abe5911f8e12aa59b1a58ee64e7d7ca3232dc1d25",
+      "sha256_copia": "dc3169ccc93ce4bcc6cfe52abe5911f8e12aa59b1a58ee64e7d7ca3232dc1d25"
+    },
+    {
+      "origen": "modelos/v2/modelo_final/metricas_prueba.csv",
+      "destino": "datos/modelos/v2/modelo_final/metricas_prueba.csv",
+      "bytes": 515,
+      "sha256_origen": "d151108fb04f2b0376bf826fa5bf59e2d7a00ed9824f77f8e4121bae4b037869",
+      "sha256_copia": "d151108fb04f2b0376bf826fa5bf59e2d7a00ed9824f77f8e4121bae4b037869"
+    },
+    {
+      "origen": "modelos/v2/26_seleccion_modelo_final/metricas_prueba.csv",
+      "destino": "datos/modelos/v2/26_seleccion_modelo_final/metricas_prueba.csv",
+      "bytes": 934,
+      "sha256_origen": "9baa4421ea513b29c7856f708ffe303bc33984f0157a2435cac6a4ba0e57dca5",
+      "sha256_copia": "9baa4421ea513b29c7856f708ffe303bc33984f0157a2435cac6a4ba0e57dca5"
+    },
+    {
+      "origen": "grilla_maestra/grilla_maestra_ATD_Caqueta.gpkg",
+      "destino": "datos/grilla_maestra/grilla_maestra_ATD_Caqueta.gpkg",
+      "bytes": 10727424,
+      "sha256_origen": "32c540b2f837e7cc0194ce50dbd89518f8cb6f07cfe79d83c90cc80f27b0b4c0",
+      "sha256_copia": "32c540b2f837e7cc0194ce50dbd89518f8cb6f07cfe79d83c90cc80f27b0b4c0"
+    },
+    {
+      "origen": "LIM_CAQUETA/Limite_caqueta.shp",
+      "destino": "datos/LIM_CAQUETA/Limite_caqueta.shp",
+      "bytes": 432204,
+      "sha256_origen": "527bd2e9095ebc4ef188fde4c015a5f5fffcc57d6b14a6df421bf4b777c4f97c",
+      "sha256_copia": "527bd2e9095ebc4ef188fde4c015a5f5fffcc57d6b14a6df421bf4b777c4f97c"
+    },
+    {
+      "origen": "LIM_CAQUETA/Limite_caqueta.shx",
+      "destino": "datos/LIM_CAQUETA/Limite_caqueta.shx",
+      "bytes": 108,
+      "sha256_origen": "0d6b53f00c7467e454e9ae8fcb8858dfc1cf5ad79b2b7c242bcb2fe530411733",
+      "sha256_copia": "0d6b53f00c7467e454e9ae8fcb8858dfc1cf5ad79b2b7c242bcb2fe530411733"
+    },
+    {
+      "origen": "LIM_CAQUETA/Limite_caqueta.dbf",
+      "destino": "datos/LIM_CAQUETA/Limite_caqueta.dbf",
+      "bytes": 305,
+      "sha256_origen": "32ac105441063fe5e75c34b7641c0a7ffd3d8d581639a1067a7ac354f2514985",
+      "sha256_copia": "32ac105441063fe5e75c34b7641c0a7ffd3d8d581639a1067a7ac354f2514985"
+    },
+    {
+      "origen": "LIM_CAQUETA/Limite_caqueta.prj",
+      "destino": "datos/LIM_CAQUETA/Limite_caqueta.prj",
+      "bytes": 427,
+      "sha256_origen": "a214f5f397ee2aa008c9e08b63572c9fc07f40735949e6996e7016eff52cefd4",
+      "sha256_copia": "a214f5f397ee2aa008c9e08b63572c9fc07f40735949e6996e7016eff52cefd4"
+    },
+    {
+      "origen": "LIM_CAQUETA/Limite_caqueta.cpg",
+      "destino": "datos/LIM_CAQUETA/Limite_caqueta.cpg",
+      "bytes": 5,
+      "sha256_origen": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "sha256_copia": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+      "origen": "dataset_modelamiento/dataset_modelamiento_Caqueta_panel_consolidado.csv",
+      "destino": "datos/dataset_modelamiento/panel_visualizacion.csv.gz",
+      "bytes_origen": 269641468,
+      "bytes": 22847951,
+      "sha256_origen": "bed0dd328666e1642c189a847f0566c03aad641028a2ba4ec0e89dab332f2666",
+      "sha256_copia": "f3ac24e99935e28b18497a6e662c14974e7bf3e8d1292431f6e496b4b17a4f45",
+      "transformacion": "Mismas filas; solo COLUMNAS_PANEL; CSV comprimido gzip, sin redondeo explicito.",
+      "filas": 478304,
+      "columnas": [
+        "id_celda",
+        "y_alerta",
+        "freq_hist",
+        "freq_ult_4",
+        "periodo",
+        "dist_via_m",
+        "dist_centro_pob_m",
+        "dist_drenaje_m",
+        "elev_media_m",
+        "n_fuegos_4t",
+        "precip_t1_mm",
+        "temp_t1_C",
+        "pct_bosque_prev"
+      ]
+    }
+  ]
+}

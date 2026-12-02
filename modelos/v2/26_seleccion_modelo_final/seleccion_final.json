@@ -1,0 +1,38 @@
+{
+  "generado": "2026-10-21T17:40:32",
+  "modelo_final": "XGBoost",
+  "configuracion": "Conservador",
+  "parametros": {
+    "n_estimators": 800,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 10,
+    "reg_lambda": 1.0,
+    "gamma": 0.0
+  },
+  "umbral": 0.4984155595302582,
+  "precision_minima": 0.5875720370834377,
+  "criterio": "Paso 1: superar a la persistencia en ROC-AUC y PR-AUC (validación). Paso 2: mayor recall en celdas sin ATD reciente con umbral de precisión >= persistencia; empate < 0,01 -> modelo más simple.",
+  "persistencia_validacion": {
+    "conjunto": "validacion",
+    "roc_auc": 0.89497747504184,
+    "pr_auc": 0.7465528870811735,
+    "f1_score": 0.6579454985445236,
+    "precision": 0.5875720370834377,
+    "recall": 0.7474699179217468,
+    "especificidad": 0.8606236372488834,
+    "accuracy": 0.8368736201244397,
+    "tn": 40655,
+    "fp": 6584,
+    "fn": 3169,
+    "tp": 9380,
+    "umbral": null,
+    "n_sin_atd_reciente": 43824,
+    "prevalencia_sin_atd_reciente": 0.07231197517342096,
+    "roc_auc_sin_atd_reciente": 0.7700514985385069,
+    "recall_sin_atd_reciente": 0.0,
+    "precision_sin_atd_reciente": 0.0
+  }
+}

@@ -1,0 +1,65 @@
+PUBLICACION DE DASH EN AZURE APP SERVICE (LINUX, F1)
+
+Esta carpeta es independiente del resto del trabajo. Los datos estan en datos/.
+No se ejecuta ni entrena XGBoost: se visualizan predicciones precalculadas.
+
+CONFIGURAR LA APP EXISTENTE EN EL PORTAL
+1. Usar Linux, Python 3.14 (la version comprobada localmente) y plan F1.
+   Elegir una region permitida por la suscripcion. No crear otra app por accidente.
+2. En Configuracion > Variables de entorno > Configuracion de la aplicacion,
+   agregar SCM_DO_BUILD_DURING_DEPLOYMENT con valor 1 y guardar/aplicar.
+3. En Configuracion > Configuracion de pila (o Configuracion general), colocar
+   bash startup.sh
+   en Comando de inicio. Guardar/aplicar.
+   El script ejecuta Gunicorn con un proceso, dos hilos y puerto 8000.
+   El tiempo de espera de 180 s permite cargar la geometria al iniciar.
+
+PUBLICAR DESDE VS CODE
+1. Abrir unicamente esta carpeta app_visualizacion en VS Code.
+2. Instalar la extension Azure App Service de Microsoft e iniciar sesion.
+3. Panel Azure > suscripcion Azure for Students > App Services > app existente.
+4. Clic derecho > Deploy to Web App... y seleccionar esta carpeta.
+5. Confirmar la publicacion y revisar el registro de compilacion: debe instalar
+   requirements.txt. No subir un entorno virtual de Windows.
+6. Abrir el dominio predeterminado que aparece en el portal.
+   Si aparece un error, consultar Log stream/Secuencia de registro.
+   Comprobar Resumen, Mapa tecnico, Acerca del modelo, filtros y descarga CSV.
+
+ALTERNATIVA CON ZIP Y AZURE CLI
+El ZIP contiene los archivos en su raiz, sin una carpeta contenedora adicional.
+Para regenerarlo, desde esta carpeta ejecutar: python crear_paquete_azure.py
+Con Azure CLI instalada y tras iniciar sesion con az login:
+az webapp deploy --resource-group NOMBRE_GRUPO --name NOMBRE_APP --src-path app_visualizacion_azure.zip --type zip
+Sustituir NOMBRE_GRUPO y NOMBRE_APP por los recursos existentes. Configurar antes
+la compilacion y el comando de inicio indicados arriba.
+
+EJECUCION LOCAL
+Con un entorno virtual y las dependencias instaladas: python app.py
+Abrir http://127.0.0.1:8051. Gunicorn solo se utiliza en Linux/Azure;
+para instalar en Windows, puede omitirse gunicorn del comando de instalacion.
+Las versiones de requirements.txt corresponden a las usadas en la verificacion
+local; la instalacion de esos paquetes en Linux se comprobara al publicar.
+
+DATOS Y ACTUALIZACIONES
+El panel contiene las mismas filas y solo las columnas utilizadas, comprimidas
+como CSV gzip. datos/manifiesto.json registra origen, transformacion y hashes.
+El hash del panel en version.json sigue identificando el panel original del
+trabajo; no identifica el extracto de visualizacion.
+Los datos son una instantanea: los cambios del resto del proyecto no se copian
+automaticamente. Actualizar las copias de forma controlada y regenerar el ZIP.
+No se incluyen notebooks, documentos de grado, modelos entrenados ni capas
+ajenas a la visualizacion. Se conservan los archivos auxiliares del shapefile.
+
+LIMITES Y VALIDACION
+F1 puede tardar en arrancar tras inactividad y tiene cuotas de CPU y memoria.
+La verificacion local no garantiza el rendimiento ni disponibilidad en F1.
+El mapa base CARTO/OpenStreetMap requiere conexion a Internet en el navegador.
+No se configuro autenticacion: las visualizaciones y descargas quedaran
+accesibles a quien pueda entrar a la URL, segun la configuracion de Azure.
+El respaldo .respaldo_antes_azure y los caches quedan fuera del ZIP de entrega.
+Las exclusiones de VS Code se encuentran en .vscode/settings.json.
+
+DOCUMENTACION
+https://learn.microsoft.com/azure/app-service/configure-language-python
+https://github.com/microsoft/vscode-azureappservice
+https://dash.plotly.com/devtools

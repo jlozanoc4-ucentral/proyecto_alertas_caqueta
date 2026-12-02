@@ -1,0 +1,52 @@
+{
+  "resultado": "OK",
+  "origenes_sin_cambios_verificados_por_sha256": 13,
+  "panel_equivalente": "478304 filas; mismas columnas utilizadas; rtol=atol=1e-12 (comprobacion previa al paquete)",
+  "paquete_independiente": true,
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "filas_datos": 74735,
+  "filas_panel": 478304,
+  "celdas": 14947,
+  "inicio_segundos": 13.62,
+  "memoria_inicio_MiB": 267.57,
+  "rutas_http": {
+    "/": 200,
+    "/mapa-tecnico": 200,
+    "/acerca": 200,
+    "/_dash-layout": 200,
+    "/_dash-dependencies": 200,
+    "/assets/estilos.css": 200,
+    "/assets/estilos_v2.css": 200,
+    "/assets/logosimbolo_ucentral_4.png": 200
+  },
+  "paginas_callback_http": 3,
+  "callback_resumen_http": 200,
+  "mapas_por_periodo": {
+    "2022_T1": {
+      "trazas": 8,
+      "json_MiB": 4.31
+    },
+    "2022_T2": {
+      "trazas": 8,
+      "json_MiB": 4.26
+    },
+    "2022_T3": {
+      "trazas": 8,
+      "json_MiB": 4.3
+    },
+    "2022_T4": {
+      "trazas": 8,
+      "json_MiB": 4.35
+    },
+    "2023_T4": {
+      "trazas": 7,
+      "json_MiB": 4.24
+    }
+  },
+  "filtros": "categoria y ATD con/sin OK",
+  "descargas_csv": "operativa y prueba OK",
+  "duracion_pruebas_segundos": 28.5,
+  "memoria_proceso_pruebas_MiB": 343.69,
+  "zip_MiB": 24.19,
+  "limites": "Verificado en Windows/Python 3.14; Gunicorn/Linux y cuotas F1 pendientes de validar al publicar."
+}

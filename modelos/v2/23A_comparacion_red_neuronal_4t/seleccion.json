@@ -1,0 +1,55 @@
+{
+  "generado": "2026-10-21T17:13:26",
+  "algoritmo": "Red neuronal",
+  "configuracion": "Original",
+  "parametros": {
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "alpha": 0.0001,
+    "learning_rate_init": 0.001,
+    "max_iter": 300,
+    "batch_size": 512
+  },
+  "umbral_regla": 0.21153268508382259,
+  "precision_minima": 0.5875720370834377,
+  "metricas_validacion": {
+    "nombre": "Original",
+    "segundos_entrenamiento": 38.568048599991016,
+    "conjunto": "validacion",
+    "roc_auc": 0.9062110954238665,
+    "pr_auc": 0.7696093234486037,
+    "f1_score": 0.6795065712076905,
+    "precision": 0.5876060923148471,
+    "recall": 0.8054825085664197,
+    "especificidad": 0.8498274730625119,
+    "accuracy": 0.8405198367565397,
+    "tn": 40145,
+    "fp": 7094,
+    "fn": 2441,
+    "tp": 10108,
+    "umbral": 0.21153268508382259,
+    "n_sin_atd_reciente": 43824,
+    "prevalencia_sin_atd_reciente": 0.07231197517342096,
+    "roc_auc_sin_atd_reciente": 0.8181981631720929,
+    "recall_sin_atd_reciente": 0.5039444619753866,
+    "precision_sin_atd_reciente": 0.297892184293975,
+    "regla_umbral": "precisión ≥ persistencia"
+  },
+  "particion": {
+    "entrenamiento": [
+      "2016_T2",
+      "2019_T2"
+    ],
+    "validacion": [
+      "2020_T2",
+      "2021_T1"
+    ],
+    "prueba": [
+      "2022_T1",
+      "2022_T4"
+    ]
+  }
+}

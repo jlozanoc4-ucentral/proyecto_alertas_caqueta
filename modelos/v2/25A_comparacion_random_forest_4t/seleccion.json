@@ -1,0 +1,51 @@
+{
+  "generado": "2026-10-21T17:33:59",
+  "algoritmo": "Random Forest",
+  "configuracion": "Hojas grandes",
+  "parametros": {
+    "n_estimators": 500,
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 20,
+    "max_features": "sqrt"
+  },
+  "umbral_regla": 0.49395295423939195,
+  "precision_minima": 0.5875720370834377,
+  "metricas_validacion": {
+    "nombre": "Hojas grandes",
+    "segundos_entrenamiento": 38.318399799987674,
+    "conjunto": "validacion",
+    "roc_auc": 0.9207471478206077,
+    "pr_auc": 0.7953614550992456,
+    "f1_score": 0.687330466424082,
+    "precision": 0.5875798880153837,
+    "recall": 0.8278747310542672,
+    "especificidad": 0.8456360210842736,
+    "accuracy": 0.8419080751990365,
+    "tn": 39947,
+    "fp": 7292,
+    "fn": 2160,
+    "tp": 10389,
+    "umbral": 0.49395295423939195,
+    "n_sin_atd_reciente": 43824,
+    "prevalencia_sin_atd_reciente": 0.07231197517342096,
+    "roc_auc_sin_atd_reciente": 0.8546084607996255,
+    "recall_sin_atd_reciente": 0.4465130956137583,
+    "precision_sin_atd_reciente": 0.31437458342590535,
+    "regla_umbral": "precisión ≥ persistencia"
+  },
+  "particion": {
+    "entrenamiento": [
+      "2016_T2",
+      "2019_T2"
+    ],
+    "validacion": [
+      "2020_T2",
+      "2021_T1"
+    ],
+    "prueba": [
+      "2022_T1",
+      "2022_T4"
+    ]
+  }
+}

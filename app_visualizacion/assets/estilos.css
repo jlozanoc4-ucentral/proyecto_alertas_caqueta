@@ -1,0 +1,387 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7f5;
+    color: #17301f
+}
+
+.pagina {
+    min-height: 100vh
+}
+
+.encabezado {
+    background: #b8d7a8;
+    color: #17301f;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    gap: 22px
+}
+
+.logo-ucentral {
+    width: 190px;
+    height: auto;
+    background: #fff;
+    border-radius: 5px;
+    padding: 5px 8px
+}
+
+.encabezado h1 {
+    margin: 0 0 8px
+}
+
+.navegacion {
+    display: flex;
+    gap: 8px;
+    padding: 10px 5%;
+    background: #fff;
+    border-bottom: 1px solid #d8e2d4
+}
+
+.enlace-nav {
+    color: #17301f;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px
+}
+
+.enlace-nav:hover {
+    background: #e7f3ea
+}
+
+.contenido {
+    display: flex;
+    gap: 20px;
+    padding: 20px 4%
+}
+
+.panel {
+    width: 260px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    height: max-content;
+    box-shadow: 0 1px 6px #0002
+}
+
+.panel h2 {
+    font-size: 18px;
+    margin: 0 0 12px
+}
+
+.panel label {
+    display: block;
+    font-weight: bold;
+    margin-top: 16px;
+    margin-bottom: 6px
+}
+
+.panel p {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #4b5b50
+}
+
+.panel-resumen {
+    border-top: 5px solid #16803d
+}
+
+.contenido main {
+    flex: 1;
+    min-width: 0
+}
+
+.kpis {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px
+}
+
+.kpi {
+    background: #fff;
+    border-left: 5px solid #16803d;
+    border-radius: 6px;
+    padding: 12px 18px;
+    min-width: 110px;
+    box-shadow: 0 1px 5px #0001
+}
+
+.kpi span {
+    display: block;
+    font-size: 12px;
+    color: #536158
+}
+
+.kpi strong {
+    font-size: 22px
+}
+
+.pie-mapa {
+    margin: 10px 4px 0
+}
+
+.graficos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px
+}
+
+@media(max-width:900px) {
+    .encabezado {
+        align-items: flex-start;
+        gap: 14px
+    }
+
+    .logo-ucentral {
+        width: 130px
+    }
+
+    .contenido {
+        display: block
+    }
+
+    .panel {
+        width: auto;
+        margin-bottom: 16px
+    }
+
+    .graficos {
+        grid-template-columns: 1fr
+    }
+}
+
+/* Resumen: mapa a pantalla completa y pie de página */
+.contenido-completo {
+    padding: 14px 1.5% 0
+}
+
+.mapa-completo {
+    height: 60vh;
+    min-height: 420px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 6px #0002
+}
+
+.pie-pagina {
+    margin-top: 24px;
+    background: #17301f;
+    color: #e7f3ea;
+    border-top: 5px solid #16803d;
+    padding: 24px 5%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px
+}
+
+.pie-pagina h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+    color: #fff
+}
+
+.pie-enlace {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline
+}
+
+.pie-enlace:hover {
+    color: #9be3b0
+}
+
+.pie-pagina p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0 0 8px;
+    color: #cfe0d3
+}
+
+@media(max-width:900px) {
+    .pie-pagina {
+        grid-template-columns: 1fr;
+        gap: 12px
+    }
+}
+
+/* Hace que el gráfico de plotly llene todo el alto del contenedor del mapa */
+.mapa-completo .js-plotly-plot,
+.mapa-completo .plot-container,
+.mapa-completo .svg-container {
+    height: 100% !important
+}
+
+/* Controles visibles del mapa del resumen */
+.mapa-envoltura {
+    position: relative
+}
+
+.controles-mapa {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 10
+}
+
+.grupo-zoom {
+    display: flex;
+    flex-direction: column;
+    width: 38px;
+    box-shadow: 0 1px 6px #0004;
+    border-radius: 6px;
+    overflow: hidden
+}
+
+.grupo-flechas {
+    display: grid;
+    grid-template-columns: repeat(3, 34px);
+    grid-template-rows: repeat(3, 34px);
+    gap: 3px
+}
+
+.btn-mapa {
+    width: 100%;
+    height: 38px;
+    border: none;
+    background: #fff;
+    color: #17301f;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1
+}
+
+.grupo-zoom .btn-mapa + .btn-mapa {
+    border-top: 1px solid #d8e2d4
+}
+
+.grupo-flechas .btn-mapa {
+    height: 34px;
+    font-size: 14px;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px #0004
+}
+
+.btn-mapa:hover {
+    background: #e7f3ea
+}
+
+.btn-mapa:active {
+    background: #b8d7a8
+}
+
+/* Sección de gráficas explicativas bajo el mapa */
+.seccion-graficas {
+    margin-top: 28px
+}
+
+.seccion-graficas h2 {
+    font-size: 20px;
+    margin: 26px 0 4px
+}
+
+.seccion-graficas h3 {
+    font-size: 15px;
+    margin: 20px 0 8px;
+    color: #16803d;
+    text-transform: uppercase;
+    letter-spacing: .04em
+}
+
+.nota-seccion {
+    font-size: 13px;
+    color: #536158;
+    margin: 0 0 10px
+}
+
+/* Rejilla adaptable: 3 columnas en PC, 2 en tableta, 1 en celular */
+.rejilla-graficas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px
+}
+
+.rejilla-graficas.dos-columnas {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+@media (max-width: 1100px) {
+    .rejilla-graficas {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@media (max-width: 700px) {
+    .rejilla-graficas,
+    .rejilla-graficas.dos-columnas {
+        grid-template-columns: 1fr
+    }
+}
+
+.etiqueta-grupo {
+    display: inline-block;
+    margin: 6px 0 0 10px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #16803d;
+    text-transform: uppercase;
+    letter-spacing: .04em
+}
+
+.tarjeta-grafica {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 5px #0001;
+    padding: 6px;
+    min-width: 0
+}
+
+/* Título del mapa en HTML: se parte en varias líneas si la pantalla es angosta */
+.titulo-mapa {
+    margin: 0;
+    padding: 16px 20px 8px;
+    background: #fff;
+    border-radius: 8px 8px 0 0;
+    font-size: 22px;
+    line-height: 1.3;
+    color: #17301f
+}
+
+.titulo-mapa {
+    box-shadow: 0 1px 6px #0002
+}
+
+.titulo-mapa + .mapa-envoltura .mapa-completo {
+    border-radius: 0 0 8px 8px
+}
+
+@media (max-width: 700px) {
+    .titulo-mapa {
+        font-size: 17px;
+        padding: 12px 14px 6px
+    }
+
+    .contenido-completo {
+        padding: 10px 8px 0
+    }
+
+    .encabezado h1 {
+        font-size: 20px
+    }
+
+    .mapa-completo {
+        height: 78vh !important;
+        min-height: 560px !important
+    }
+
+    .controles-mapa {
+        transform: scale(.85);
+        transform-origin: top left
+    }
+}
